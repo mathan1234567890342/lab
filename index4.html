@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>4.PROGRAM USING CLASS AND OBJECT</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 30px;
+      background-color: #f0f0f0;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+    }
+
+    .code-container {
+      position: relative;
+      background: #2d2d2d;
+      color: #f8f8f2;
+      padding: 20px;
+      border-radius: 8px;
+      font-family: Consolas, monospace;
+      margin-top: 20px;
+      white-space: pre-wrap;
+    }
+
+    .copy-button {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .copy-button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>4.PROGRAM USING CLASS AND OBJECT</h2>
+
+  <div class="code-container">
+    <button class="copy-button" onclick="copyCode(this)">Copy</button>
+<pre><code>class Person:
+    def __init__(self, name, age):   # init method correct
+        self.name = name
+        self.age = age
+
+    def display_info(self):
+        print(f"Name: {self.name}, Age: {self.age}")  # f-string correct
+
+# object creation correct
+person1 = Person("Alice", 30)
+person2 = Person("Bob", 25)
+
+person1.display_info()
+person2.display_info()</code></pre>
+  </div>
+
+  <script>
+    function copyCode(button) {
+      const code = button.nextElementSibling.innerText;
+      navigator.clipboard.writeText(code).then(() => {
+        button.innerText = 'Copied!';
+        setTimeout(() => button.innerText = 'Copy', 2000);
+      }).catch(err => {
+        console.error('Copy failed:', err);
+        button.innerText = 'Error';
+      });
+    }
+  </script>
+
+</body>
+</html>

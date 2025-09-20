@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>1.PROGRAM USING DIMENTORY DATA ITEM,LIST,DICTIONARY AND Tuple</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #f0f0f0;
+    }
+    .code-container {
+      position: relative;
+      background-color: #1e1e1e;
+      color: #dcdcdc;
+      padding: 20px;
+      border-radius: 8px;
+      font-family: Consolas, monospace;
+      white-space: pre-wrap;
+      line-height: 1.5;
+    }
+    .copy-button {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+    .copy-button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>>1.PROGRAM USING DIMENTORY DATA ITEM,LIST,DICTIONARY AND Tuple</h2>
+
+  <div class="code-container">
+    <button class="copy-button" onclick="copyCode()">Copy</button>
+    <code id="code-block">
+# Variable declarations
+name = "john"
+age = 30
+height = 175.5
+is_student = False
+
+# List of fruits
+fruits = ["apples", "banana", "cherry"]
+
+# List of numbers
+numbers = [1, 2, 3, 4, 5]
+
+# Dictionary representing a person
+person = {"name": "Alice", "age": 25, "city": "New York"}
+
+# Tuple for coordinates and dimensions
+coordinates = (40.7128, -74.0060)
+dimensions = (12, 8, 5)
+
+# Print basic information
+print("Name:", name)
+print("Age:", age)
+print("Height:", height)
+print("Numbers:", numbers)
+print("Is_Student:", is_student)
+
+# Print list and dictionary
+print("\nFruits:", fruits)
+print("\nPerson:", person)
+
+# Loop through dictionary and print each key-value pair
+for key, value in person.items():
+    print(key + ":", value)
+
+# Print tuples
+print("\nCoordinates:", coordinates)
+print("Dimensions:", dimensions)
+    </code>
+  </div>
+
+  <script>
+    function copyCode() {
+      const code = document.getElementById('code-block').innerText;
+      navigator.clipboard.writeText(code)
+        .then(() => alert("Code copied to clipboard!"))
+        .catch((err) => alert("Failed to copy code: " + err));
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+    <style>
+        body {
+            background-color: orange;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            background-color: #ff00ff;
+            padding: 10px;
+            color: white;
+        }
+
+        h3 {
+            background-color: yellow;
+            padding: 5px;
+        }
+
+        .login {
+            margin: 20px auto;
+            background: rgba(255, 255, 255, 0.2);
+            width: 350px;
+            padding: 20px;
+            border-radius: 16px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <center>
+            <h1>SHANMUGA INDUSTRIES ARTS AND SCIENCE COLLEGE</h1>
+            <h2>STUDENT DETAILS</h2>
+
+            <form action="/confirm" method="post">
+                <label>Name</label><br>
+                <input type="text" name="name" required><br><br>
+                <input type="submit" value="Submit">
+            </form>
+        </center>
+    </div>
+
+    <!-- Example of Confirmation Section (You should render this separately after form submission) -->
+    <!-- Replace {{variable}} with actual values via server-side code (e.g., Flask or Django) -->
+    <!-- OR delete this block if you are not using a backend -->
+
+    <!-- <div class="login">
+        <center>
+            <h1>SHANMUGA INDUSTRIES ARTS AND SCIENCE COLLEGE</h1>
+            <h3>Registration Successful</h3>
+
+            <table>
+                <tr><td>Name</td><td>John Doe</td></tr>
+                <tr><td>Register Number</td><td>123456</td></tr>
+                <tr><td>Classes</td><td>B.Sc. CS</td></tr>
+                <tr><td>Year</td><td>2nd</td></tr>
+                <tr><td>Blood Group</td><td>O+</td></tr>
+                <tr><td>Address</td><td>123 Main Street</td></tr>
+                <tr><td>Father Name</td><td>Mr. Kumar</td></tr>
+                <tr><td>Mother Name</td><td>Mrs. Lakshmi</td></tr>
+                <tr><td>Age</td><td>20</td></tr>
+                <tr><td>City</td><td>Chennai</td></tr>
+            </table>
+        </center>
+    </div> -->
+
+</body>
+</html>
